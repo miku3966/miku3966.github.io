@@ -5,7 +5,6 @@ description: "块级元素和内联元素大多数 HTML 元素被定义为块级
 tags: ["前端", "HTML"]
 category: "前端"
 draft: false
-image: "/covers/016.webp"
 ---
 
 ## 块级元素和内联元素

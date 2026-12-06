@@ -277,6 +277,40 @@ setClickOutsideToClose("nav-menu-panel", ["nav-menu-panel", "nav-menu-switch"])
 setClickOutsideToClose("search-panel", ["search-panel", "search-bar", "search-switch"])
 
 
+const RANDOM_COVER_TOTAL = 100;
+const randomCoverDeck: number[] = [];
+const randomCoverMap = new Map<string, string>();
+
+function nextRandomCover(): string {
+	if (randomCoverDeck.length === 0) {
+		for (let i = 1; i <= RANDOM_COVER_TOTAL; i++) {
+			randomCoverDeck.push(i);
+		}
+		for (let i = randomCoverDeck.length - 1; i > 0; i--) {
+			const j = Math.floor(Math.random() * (i + 1));
+			[randomCoverDeck[i], randomCoverDeck[j]] = [randomCoverDeck[j], randomCoverDeck[i]];
+		}
+	}
+	const num = String(randomCoverDeck.pop()!).padStart(3, '0');
+	return url(`/covers/${num}.webp`);
+}
+
+function applyRandomCovers() {
+	const imgs = document.querySelectorAll<HTMLImageElement>('img[data-random-cover]');
+	imgs.forEach((img) => {
+		const key = img.dataset.randomCover || '';
+		let coverUrl = key ? randomCoverMap.get(key) : undefined;
+		if (!coverUrl) {
+			coverUrl = nextRandomCover();
+			if (key) randomCoverMap.set(key, coverUrl);
+		}
+		if (img.getAttribute('src') !== coverUrl) {
+			img.src = coverUrl;
+		}
+	});
+}
+applyRandomCovers();
+
 function loadTheme() {
 	const theme = getStoredTheme()
 	setTheme(theme)
@@ -404,7 +438,10 @@ const setup = () => {
 			navbar.classList.add('navbar-hidden')
 		}
 	})
-	window.swup.hooks.on('content:replace', initCustomScrollbar)
+	window.swup.hooks.on('content:replace', () => {
+		initCustomScrollbar();
+		applyRandomCovers();
+	})
 	window.swup.hooks.on('visit:start', (visit: {to: {url: string}}) => {
 		// change banner height immediately when a link is clicked
 		const bodyElement = document.querySelector('body')

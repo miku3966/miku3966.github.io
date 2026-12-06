@@ -5,7 +5,6 @@ description: "​ 数码管0~9循环显示 一个数码管是由a、b、c、d、
 tags: ["单片机", "51单片机"]
 category: "51单片机"
 draft: false
-image: "/covers/021.webp"
 ---
 
 ​ 数码管0~9循环显示
