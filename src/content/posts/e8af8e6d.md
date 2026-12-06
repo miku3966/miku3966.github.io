@@ -6,6 +6,7 @@ description: "​ 使用EasyX图形库绘制，在VC中安装，EasyX官网：Ea
 tags: ["C++"]
 category: "C++"
 draft: false
+image: "/covers/024.webp"
 ---
 
 ​ 使用EasyX图形库绘制，在VC中安装，EasyX官网：[EasyX Graphics Library for C++](https://easyx.cn/)

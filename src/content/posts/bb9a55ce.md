@@ -6,6 +6,7 @@ description: "时钟周期、机器周期、指令周期与指令时序时钟周
 tags: ["单片机", "51单片机"]
 category: "51单片机"
 draft: false
+image: "/covers/017.webp"
 ---
 
 ## 时钟周期、机器周期、指令周期与指令时序

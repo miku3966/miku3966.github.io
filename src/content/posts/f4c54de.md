@@ -5,6 +5,7 @@ description: "介绍串口是一种应用十分广泛的通讯接口，串口成
 tags: ["单片机", "51单片机"]
 category: "51单片机"
 draft: false
+image: "/covers/025.webp"
 ---
 
 ### 介绍
