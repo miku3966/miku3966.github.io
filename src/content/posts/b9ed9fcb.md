@@ -2,7 +2,6 @@
 title: "HTML基础（块级元素、内联元素、表单元素）"
 published: 2024-07-26
 description: "块级元素和内联元素大多数 HTML 元素被定义为块级元素或 内联元素 。 块级元素 ：块级元素在浏览器显示时，通常会以新行来开始（和结束）。也就是每个块级元素会独占一行以上。可以包含其他块级元素和行内元素。例如段落、标题、列表、表格等..."
-image: "https://s2.loli.net/2024/07/28/SPxuC7HoOsv5yFT.jpg"
 tags: ["前端", "HTML"]
 category: "前端"
 draft: false

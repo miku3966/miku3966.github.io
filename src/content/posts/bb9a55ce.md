@@ -3,7 +3,6 @@ title: "51点灯闪烁（汇编+c语言）"
 published: 2024-07-23
 updated: 2024-07-25
 description: "时钟周期、机器周期、指令周期与指令时序时钟周期：时钟周期是单片机时钟控制信号的基本时间单位。若晶振的震荡频率为f，则时钟周期为T=1/f。如一块单片机晶振为f=6MHz,T=166.7ns。 机器周期：CPU完成一个基本操作所需要的时..."
-image: "https://s2.loli.net/2024/07/28/LzOm2YkdMINJnAB.png"
 tags: ["单片机", "51单片机"]
 category: "51单片机"
 draft: false

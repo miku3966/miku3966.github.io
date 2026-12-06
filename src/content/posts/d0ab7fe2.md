@@ -2,7 +2,6 @@
 title: "八段数码管静态显示（汇编+C语言）"
 published: 2024-07-25
 description: "​ 数码管0~9循环显示 一个数码管是由a、b、c、d、e、f、g、dp八个二极管组成，八个LED一端接在一起，另一端引脚引出来。二极管如果阳极连在一起，就是共阳极数码管，阴极连在一起，就是共阴极数码管。 带小数点也就是dp点亮 共阴..."
-image: "https://s2.loli.net/2024/07/24/rw3aQTqdVcnH4Ij.png"
 tags: ["单片机", "51单片机"]
 category: "51单片机"
 draft: false

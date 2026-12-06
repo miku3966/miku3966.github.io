@@ -3,7 +3,6 @@ title: "贪吃蛇（C++）"
 published: 2024-07-26
 updated: 2024-07-27
 description: "​ 使用EasyX图形库绘制，在VC中安装，EasyX官网：EasyX Graphics Library for C++ EasyX官方文档：EasyX 文档 - 使用教程 123456789101112131415161718192..."
-image: "https://s2.loli.net/2024/07/26/YlncvpgeLojBtZx.jpg"
 tags: ["C++"]
 category: "C++"
 draft: false
