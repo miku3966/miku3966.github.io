@@ -1,0 +1,13 @@
+{
+  "skills": {
+    "engineering-blog-post": {
+      "commit": "2b1c9c90204bf3feafff44060962861984aa8a9a",
+      "computedHash": "f41a86de54d204f54f836e92a099e79bb09707fd4ffb9036bff40ea9f6a66f93",
+      "installMode": "copy",
+      "skillPath": "skills/engineering-blog-post/SKILL.md",
+      "source": "samber/developer-relations-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
